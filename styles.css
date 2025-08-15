@@ -3,10 +3,6 @@
     padding: 0;
 }
 
-div {
-    /* border: 2px solid red; */
-}
-
 body {
     display: flex;
     flex-direction: column;
@@ -16,8 +12,7 @@ body {
 
 .header {
     display: flex;
-    background-color: rgba(33, 61, 75, 0.619);
-    padding: 4px;
+    background-color: rgba(5, 53, 75, 0.281);
     align-items: center;
     font-size: 20px;
     position: fixed;
@@ -32,10 +27,14 @@ body {
 
 .footer {
     display: flex;
-    background-color: rgba(182, 181, 181, 0.444);
-    padding: 16px;
+    background-image: linear-gradient(rgba(234, 251, 195, 0.621), rgb(237, 255, 181));
+    /* background-color: rgba(0, 181, 166, 0.621); */
+    padding: 14px;
     align-items: center;
     justify-content: center;
+    box-shadow: 0 -10px 10px rgba(0, 0, 0, 0.621);
+    color:rgba(71, 39, 0, 0.621)
+    /* border-top:groove 6px rgba(29, 68, 65, 0.621); */
 }
 
 .links {
@@ -50,6 +49,10 @@ body {
 a {
     text-decoration: none;
     color: white;
+}
+
+a:hover {
+    border-bottom: double 7px rgb(110, 110, 172);
 }
 
 .top-img,
@@ -85,16 +88,29 @@ a {
 }
 
 .section-1-left {
+    text-shadow: 2px 2px 40px rgb(255, 255, 255);
     width: 400px;
+    font-size: 21px;
     justify-content: center;
 }
 
+p {
+    font-size: 18px;
+}
+
 button {
-    width: 80px;
-    height: 40px;
+    width: 90px;
+    height: 45px;
     border: 0;
     border-radius: 5px;
-    background-color: rgba(87, 149, 176, 0.833);
+    color: white;
+    background-color: rgba(214, 214, 214, 0.435);
+    text-shadow: 6px 6px 10px rgb(255, 255, 255);
+    /* box-shadow: 1px -1px 2px white; */
+}
+
+button:hover {
+    box-shadow: 1px -1px 20px white;
 }
 
 .section-1 {
