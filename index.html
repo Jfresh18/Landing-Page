@@ -4,23 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title>Landing Page</title>
+    <title>Dark Souls Landing Page</title>
 </head>
 
 <body>
 
     <div class="header">
-        <div class="logo"><img src="images/dslogogif.gif" alt="gif of some iconic dark souls characters"></div>
+        <div class="logo"><a class="white-link" href="https://www.newgrounds.com/art/view/juicytoucan/dark-souls-legends-gif" target="_blank"><img class="header-gif" src="images/dslogogif.gif" alt="gif of some iconic dark souls characters"></a>
+        </div>
         <ul class="links">
-            <li><a class="white-link" href="#">Firelink Shrine</a></li>
-            <li><a class="white-link" href="#">Anor Londo</a></li>
-            <li><a class="white-link" href="#">Blighttown</a></li>
+            <li><a class="white-link" href="#top-img">Firelink Shrine</a></li>
+            <li><a class="white-link" href="#section-2">Anor Londo</a></li>
+            <li><a class="white-link" href="#section-3">Blighttown</a></li>
         </ul>
     </div>
     
    
 
-        <div class="top-img">
+        <div class="top-img" id="top-img">
              
             <div class="section section-1">
 
@@ -29,7 +30,7 @@
                     <div class="section-1-left">
                         <h1>Welcome home, Ashen One</h1>
                         <p>Ashen one, forgive me if this soundeth strange. The eyes show a world without fire, a vast stretch of darkness. But 'tis different to what is seen when stripped of vision. In the far distance, I sense the presence of tiny flames. Like precious embers, left to us by past Lords, linkers of the fire. Could this be what draws me to this strangely enticing darkness?</p>
-                        <button type="button">Level up</button>
+                        <button class="section-1-button" type="button">Level up</button>
                     </div>
                     <div class="section-1-right">
                         <img src="images/dsgifnum2.gif" alt="dark souls eclipse gif">
@@ -40,34 +41,32 @@
         </div>  
 
         <div class="bottom-img">
-            <div class="section section-2">
+            <div class="section section-2"  id="section-2">
                 <h2>The Dark Souls Series</h2>
 
                 <div class="section-2-cards">
 
                         <div class="section-2-card">
-                        <img class="section-2-img" src="images/ds1cover3.jpeg">
+                        <img class="section-2-img" src="images/ds1cover3.jpeg" alt="Dark souls 1 cover">
                         <a href="https://i.ebayimg.com/00/s/OTMzWDYxOA==/z/920AAOSwRZ5kVGOT/$_57.JPG?set_id=8800005007" target="_blank">Image Source</a>
                         </div>
 
                     
 
                         <div class="section-2-card">
-                        <img class="section-2-img" src="images/ds2cover2.jpeg">
+                        <img class="section-2-img" src="images/ds2cover2.jpeg" alt="Dark souls 2 cover">
                         <a href="https://glitchwave.com/game/dark-souls-ii/release/dark-souls-ii-scholar-of-the-first-sin-windows/" target="_blank">Image Source</a>
                         </div>
 
 
                         <div class="section-2-card">
-                        <img class="section-2-img" src="images/ds3cover2.jpg">
+                        <img class="section-2-img" src="images/ds3cover2.jpg" alt="Dark souls 3 cover">
                         <a href="https://www.imdb.com/title/tt27478591/" target="_blank">Image Source</a>
                         </div>
-                    
-
                 </div>
             </div>
 
-            <div class="section section-3">
+            <div class="section section-3" id="section-3">
 
                 <div class="quote">
                     <p class="quote-text">"Oh, hello there. I will stay behind, to gaze at the sun.
@@ -80,21 +79,28 @@
 
             <div class="section section-4">
 
+                <div class="empty"></div>
+
                 <div class="ad">
                     <div class="ad-left">
-
+                        <h3>Click here for free souls!</h3>
+                        <p>Click here to sign up for our 99% free of charge opportunity to get free souls right now.</p>
                     </div>
 
-                    <button type="button">sign up</button>
+                    <button type="button" class="section-4-button">Free Souls</button>
                 </div>
-
+                <div class="empty"></div>
             </div>
         </div>
 
-        <div class="footer">Don't you dare go hollow</div>
-
-
-
+        <div class="footer">
+            <div class="footer-div">
+            <p class="bglinks">BG Images: <a class="white-link" href="https://www.reddit.com/r/darksouls3/comments/nyncqy/found_a_cool_new_ds3_wallpaper/" target="_blank">Image 1</a> 
+                <a class="white-link" href="https://wall.alphacoders.com/big.php?i=950383" target="_blank" referrerpolicy="no-referrer">Image 2</a></p></div>
+                <div class="footer-div">
+            <p class="footer-text">Don't you dare go hollow</p>
+            </div>
+            <div class="footer-div fd3"></div>
+        </div>
 </body>
-
 </html>

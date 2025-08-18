@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    scroll-behavior: smooth;
 }
 
 body {
@@ -12,7 +13,6 @@ body {
 
 .header {
     display: flex;
-    /* background-color: rgba(5, 53, 75, 0.281); */
     background-color: rgb(20, 20, 20);
     align-items: center;
     font-size: 20px;
@@ -20,22 +20,47 @@ body {
     width: 100%;
 }
 
-.logo > img {
+.logo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 8px;
+}
+
+.header-gif {
     height: 50px;
     width: auto;
-    padding: 0 16px;
 }
 
 .footer {
     display: flex;
-    background-image: linear-gradient(rgba(234, 251, 195, 0.621), rgb(237, 255, 181));
-    /* background-color: rgba(0, 181, 166, 0.621); */
-    padding: 14px;
+    background-color: rgb(43, 43, 43);
+    padding: 20px;
     align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 -3px 4px rgb(35, 35, 34);
+    color:rgb(170, 167, 164);
+}
+
+.footer-div {
+    flex: 1 1 auto;
+}
+
+.fd3 {
+    flex: 2 1 auto;
+    min-width: none;
+}
+
+.bglinks {
+    gap: 14px;
+    display: flex;
+}
+
+.footer-text {
+    padding: 0;
+    display: flex;
     justify-content: center;
-    box-shadow: 0 -10px 10px rgba(0, 0, 0, 0.621);
-    color:rgba(71, 39, 0, 0.621)
-    /* border-top:groove 6px rgba(29, 68, 65, 0.621); */
 }
 
 .links {
@@ -94,17 +119,19 @@ p {
 }
 
 button {
-    width: 90px;
-    height: 45px;
     border: 0;
     border-radius: 5px;
+}
+
+.section-1-button {
     color: white;
     background-color: rgba(214, 214, 214, 0.435);
     text-shadow: 6px 6px 10px rgb(255, 255, 255);
-    /* box-shadow: 1px -1px 2px white; */
+    width: 90px;
+    height: 45px;
 }
 
-button:hover {
+.section-1-button:hover {
     box-shadow: 1px -1px 20px white;
 }
 
@@ -150,6 +177,7 @@ button:hover {
     text-shadow: 1px 1px 6px rgb(202, 132, 0);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     box-shadow: 0px -6px 15px rgb(107, 107, 122);
+    scroll-margin-top: 50px;
 }
 
 .section-2-cards {
@@ -180,18 +208,25 @@ button:hover {
     text-decoration: none;
 }
 
+
+
+.section-2-card > a:hover {
+    text-shadow: 4px 4px 2px rgb(202, 132, 0);
+}
+
 .section-3 {
-    padding: 125px 0;
-    color: white;
+    height: 500px;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: flex-end;
+    scroll-margin-top: 50px;
 }
 
 .quote {
-    max-width: 400px;
-    font-size: 40px;
+    max-width: 450px;
     font-family: Georgia, 'Times New Roman', Times, serif;
     display: flex;
     flex-direction: column;
-    padding-bottom: 80px;
     gap: 8px;
 }
 
@@ -201,17 +236,63 @@ button:hover {
 }
 
 .quote-text {
-    font-size: 28px;
+    font-size: 36px;
 }
 
 .section-4 {
-    height: 300px;
+    height: 200px;
     align-items: flex-end;
+    width: 100%;
+    padding-bottom: 80px;
 }
 
 .ad {
-    background-color: aqua;
+    background-color: rgb(25, 108, 96);
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    padding: 34px 70px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    flex: auto;
+}
 
+.ad-left {
+    display: flex;
+    flex-direction: column;
+    font-weight: 50;
+    color: rgb(202, 202, 202);
+    gap: 4px;
+    margin-right: auto;
+}
+
+.ad-left > h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: white;
+}
+
+.ad-left > p {
+    font-size: 12px;
+}
+
+.section-4-button {
+    flex-shrink: 0;
+    width: 120px;
+    height: 40px;
+    text-align: center;
+    background-color: rgb(25, 108, 96);
+    border: 2px solid white;
+    color: white;
+}
+
+.section-4-button:hover {
+    background-color: rgb(15, 157, 135);
+}
+
+.empty {
+    flex: 1;
 }
 
 .section-2,
